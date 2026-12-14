@@ -5,7 +5,7 @@
 
 
 ![Power BI Page 1 - Overview](images/dashboard_exec.overview.png)
-![Power BI Page 2 - Mode & Vendor Reliability](images/dashboard_reliability overview.png)
+
 
 ## What this project is about
 This project analyzes historical pharmaceutical and health-commodity shipments to:
